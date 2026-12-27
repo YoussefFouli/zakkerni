@@ -8,14 +8,6 @@
 
     flutter run
 
-الاسم الظاهر Zakkerni، بس المعرّف لسه `com.zikray.app` ومشروع Firebase لسه `zikray-app`، لأن تغييرهم معناه تطبيق جديد.
-
-المشروع لازم يكون في مسار كله حروف إنجليزي، لأن Gradle ما بيشتغلش من مسار فيه عربي.
-
-نسخة Windows متأجلة. عشان تبنيها امسح `enable-windows-desktop: false` من `pubspec.yaml`، وهتحتاج Visual Studio مع "Desktop development with C++"، وDeveloper Mode مفتوح.
-
-اللوجو والأيقونات بتترسم من الكود: `flutter test tool/render_icons.dart`.
-
 ## بيعمل إيه
 
 | الوقت | الروبوت |
