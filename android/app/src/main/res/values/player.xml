@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Replaces the looks of the media library's notification. -->
+<resources>
+    <item name="media3_notification_small_icon" type="drawable">@drawable/ic_stat_zikray</item>
+    <string name="default_notification_channel_name">تلاوة القرآن</string>
+</resources>

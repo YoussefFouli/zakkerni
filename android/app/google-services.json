@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "835566621861",
+    "project_id": "zikray-app",
+    "storage_bucket": "zikray-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835566621861:android:1308d07f69737d46bf694c",
+        "android_client_info": {
+          "package_name": "com.zikray.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "835566621861-4l1jg3ld5qr5pksq40nhhb38kp2g6skp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zikray.app",
+            "certificate_hash": "159f2cb9332a1d0bc2223224a65b96ed671034ec"
+          }
+        },
+        {
+          "client_id": "835566621861-e5rahjq4kfs9tumc14lqnrofgt685qgn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABg3exFchu5xQumnZ4RQro_s_I45nP_M4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "835566621861-e5rahjq4kfs9tumc14lqnrofgt685qgn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

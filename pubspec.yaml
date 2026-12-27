@@ -1,0 +1,58 @@
+name: zikray
+description: "Zakkerni, a small robot that reminds of prayers and adhkar."
+publish_to: 'none'
+version: 0.3.0+4
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  adhan_dart: ^2.0.2
+  # 5.1.2, but alarms do not wait for the phone to wake: see "Zikray patch".
+  android_alarm_manager_plus:
+    path: packages/android_alarm_manager_plus
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^23.2.0
+  # 1.0.2 with one fix, see "Zikray patch" in OverlayService.java.
+  flutter_overlay_window:
+    path: packages/flutter_overlay_window
+  flutter_tts: ^4.2.5
+  ffi: ^2.1.4
+  flutter_localizations:
+    sdk: flutter
+  path_provider: ^2.1.6
+  zikray_android:
+    path: packages/zikray_android
+  timezone: ^0.11.2
+  tray_manager: ^0.5.3
+  window_manager: ^0.5.2
+  quran: ^1.4.1
+  hijri: ^3.0.1
+  firebase_core: ^5.3.0
+  firebase_auth: ^7.2.0
+  cloud_firestore: ^7.3.0
+  firebase_crashlytics: ^6.2.0
+  firebase_analytics: ^13.2.0
+  google_sign_in: ^7.2.0
+  firebase_messaging: ^17.2.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mutation_test: ^1.8.1
+  mocktail: ^1.0.5
+
+flutter:
+  # Windows is on hold. Off, it needs no Developer Mode; delete these lines to build it.
+  config:
+    enable-windows-desktop: false
+  uses-material-design: true
+  assets:
+    - assets/adhkar/
+    - assets/stories/
+    - assets/tray.ico
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf

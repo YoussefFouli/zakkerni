@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mutations version="1.0">
+  <files><file>lib/ui/adhan_card.dart</file></files>
+  <commands>
+    <command name="test" expected-return="0" timeout="60">C:/develop/flutter/bin/flutter.bat test --no-pub test/adhan_card_test.dart</command>
+  </commands>
+</mutations>

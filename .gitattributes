@@ -1,0 +1,2 @@
+# The texts in assets are read line by line, so they keep LF on Windows too.
+* text=auto eol=lf
